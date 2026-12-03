@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/zunda-pixel/argon2-swift.git",
       "state" : {
-        "revision" : "a555f4786491ea4ddf45cae38cc127f941e1907d",
-        "version" : "0.1.0"
+        "revision" : "3d1399ea0f338974f1822e7e078541d1a744b06f",
+        "version" : "0.1.1"
       }
     },
     {
