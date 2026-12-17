@@ -42,8 +42,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/brokenhandsio/swift-cbor.git",
       "state" : {
-        "revision" : "bf0addcfeb59d5e49c519ca6c6bbabb8f47a1b92",
-        "version" : "1.0.0-rc.1"
+        "revision" : "33167886eacbcf9b0d89777ac21cb45f08f058fd",
+        "version" : "1.0.0-rc-3"
       }
     },
     {
